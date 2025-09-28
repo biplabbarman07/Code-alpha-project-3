@@ -1,0 +1,27 @@
+# --- Simple Rule-Based Chatbot ---
+
+def chatbot_response(user_input):
+    """Return a response based on user input."""
+    user_input = user_input.lower()  # Convert input to lowercase for easier matching
+    
+    if "hello" in user_input or "hi" in user_input:
+        return "Hi there!"
+    elif "how are you" in user_input:
+        return "I'm fine, thanks for asking!"
+    elif"what are you doing" in user_input:
+        return "waitng for you here darling!"
+    elif "bye" in user_input or "goodbye" in user_input:
+        return "Goodbye! Have a great day!"
+    else:
+        return "Sorry, I don't understand that."
+
+# --- Main Chat Loop ---
+print("Chatbot: Hello! Type 'bye' to exit.")
+
+while True:
+    user_input = input("You: ")
+    response = chatbot_response(user_input)
+    print("Chatbot:", response)
+    
+    if "bye" in user_input.lower():
+        break
